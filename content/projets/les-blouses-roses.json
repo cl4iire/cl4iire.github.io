@@ -1,0 +1,25 @@
+{
+  "titre": "Les Blouses Roses",
+  "masquer": false,
+  "ordre": 1,
+  "categorie": "documentaire",
+  "annee": "2026",
+  "type": {
+    "fr": "Documentaire",
+    "en": "Documentary"
+  },
+  "duree": "3'57",
+  "video": "https://youtu.be/j1I8VRvseAU?si=vqHnnxAAUlXXyLSI",
+  "date_video": "2026-12-21",
+  "roles": {
+    "fr": "Réalisatrice et monteuse [Première Pro]",
+    "en": "Producter and editor "
+  },
+  "description": {
+    "fr": "Documentaire JRI réalisé dans le cadre de ma licence CIAN. J'ai choisi de consacrer ce reportage à l'association des Blouses Roses, en mettant l'accent sur l'engagement des bénévoles, leurs missions et leurs actions auprès des enfants hospitalisées. ",
+    "en": "A JRI documentary produced as part of my CIAN degree. I chose to focus on the Blouses Roses association, highlighting the dedication of its volunteers, their roles and the work they do to support hospitalised children."
+  },
+  "images": [
+    "/media/projets/p1270589.jpg"
+  ]
+}
